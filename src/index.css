@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-pramuka-brown-dark: #3E2723;
+  --color-pramuka-brown: #5D4037;
+  --color-pramuka-brown-light: #8D6E63;
+  --color-pramuka-red: #D32F2F;
+  --color-pramuka-red-light: #EF5350;
+  --color-pramuka-gold: #FFB300;
+  --color-pramuka-gold-light: #FFCA28;
+
+  /* High Density Theme Custom Palettes */
+  --color-density-bg: #F9F7F2;
+  --color-density-text: #3D2B1F;
+  --color-density-brown: #3D2B1F;
+  --color-density-brown-dark: #2A1D15;
+  --color-density-tan: #D2B48C;
+  --color-density-tan-dark: #A89078;
+  --color-density-border: #E5E1D8;
+}
+
+/* Custom scrollbar to keep layout premium */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

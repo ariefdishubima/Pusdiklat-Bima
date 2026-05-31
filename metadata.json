@@ -1,0 +1,8 @@
+{
+  "name": "Pusdiklatcab Bima Paramantiri Portal",
+  "description": "Portal Resmi Pusat Pendidikan dan Pelatihan Cabang Gerakan Pramuka Pusdiklatcab Bima Paramantiri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
